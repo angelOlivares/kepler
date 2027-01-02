@@ -38,7 +38,9 @@ RUN CROSS_CC=""; \
       GIT_COMMIT=${GIT_COMMIT} \
       GIT_BRANCH=${GIT_BRANCH}
 
-FROM quay.io/fedora/fedora-minimal:latest@sha256:f71556890074708e3ace907b52d4ce4735a7c2fe21d8b20b68b26e8cfb867966
+# Use Fedora's own registry: quay.io deletes superseded daily builds, which breaks
+# the pinned digest.
+FROM registry.fedoraproject.org/fedora-minimal:45@sha256:f71556890074708e3ace907b52d4ce4735a7c2fe21d8b20b68b26e8cfb867966
 
 # Build arguments for labels
 ARG VERSION

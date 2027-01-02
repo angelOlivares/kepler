@@ -2,7 +2,7 @@
 
 Kepler supports building for multiple architectures (amd64, arm64). Both base
 images in the [`Dockerfile`](../../Dockerfile) (`golang:<go-version>` and
-`fedora-minimal:latest`) are already multi-arch, so Docker pulls the correct
+`fedora-minimal:<fedora-version>`) are already multi-arch, so Docker pulls the correct
 variant automatically.
 
 ## Native Build
